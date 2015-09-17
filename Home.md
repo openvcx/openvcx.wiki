@@ -1,7 +1,7 @@
 
-OpenVCX the Open Source Video Conferencing and Streaming Server consists of two parts:
+OpenVCX - The Open Source Video Conferencing and Streaming Server consists of two parts:
 
-OpenVCX SIP server for video conferencing and WebRTC video chat, live broadcasting, recording.
+OpenVCX SIP server for video conferencing, WebRTC video chat, live broadcasting, recording.
 
 OpenVSX Stream Processor for video media streaming, transcoding, recording.
 
