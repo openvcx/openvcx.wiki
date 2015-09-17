@@ -5,7 +5,7 @@ OpenVCX SIP server for video conferencing, WebRTC video chat, live broadcasting,
 
 OpenVSX Stream Processor for video media streaming, transcoding, recording.
 
-The OpenVSX User Guide and command line reference can be found here
+The OpenVSX User Guide and command line reference can be found at
 [http://openvcx.com/vsxuserguide.php](http://openvcx.com/vsxuserguide.php)
 
 The software runs on Linux and Mac OSX.  
@@ -17,6 +17,5 @@ To get and build the software you will need gcc 4.x
     ./configure
     make
     make install
-
 
 Please submit any questions, comments, or requests for support to openvcx@gmail.com
