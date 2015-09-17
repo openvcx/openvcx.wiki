@@ -8,7 +8,10 @@ OpenVSX Stream Processor for video media streaming, transcoding, recording.
 The OpenVSX User Guide and command line reference can be found here
 [http://openvcx.com/vsxuserguide.php](http://openvcx.com/vsxuserguide.php)
 
-The software runs on Linux and Mac OSX.  OpenVSX requires gcc 4.x.  OpenVCX requires Java 6 JDK or higher and Apache Ant.  To get and build the software you will need gcc 4.x
+The software runs on Linux and Mac OSX.  
+OpenVSX requires gcc 4.x.  
+OpenVCX requires Java 6 JDK or higher and Apache Ant. 
+To get and build the software you will need gcc 4.x
 
     git clone https://github.com/openvcx/openvcx.git
     ./configure
